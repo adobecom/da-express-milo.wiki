@@ -14,11 +14,13 @@
 ```
 
 That's it! The block will automatically:
-- Load 34 hardcoded gradients
+- Fetch gradients from API endpoint (or use temporary hardcoded data)
 - Render gradient cards in a responsive grid
 - Handle card clicks and modal interactions
 - Support keyboard navigation
 - Provide "Load More" functionality
+
+> **Note:** Currently using temporary hardcoded gradients (34) while waiting for backend API. The block is designed to work with the API endpoint when ready.
 
 ---
 
@@ -49,7 +51,7 @@ Uses default settings:
 - Initial display: 24 gradients
 - Load more increment: 10 gradients
 - Modal type: Full-screen
-- Total gradients: 34 (hardcoded)
+- Data source: API endpoint (currently falls back to 34 hardcoded gradients as temporary placeholder)
 
 ### With Custom Settings
 
@@ -521,9 +523,17 @@ renderer.update(updatedGradients);
 ### 🔜 Future Enhancements
 - 🔜 Filter functionality (color type, gradient type, time period)
 - 🔜 Search functionality
-- 🔜 API integration (replace hardcoded data)
+- ✅ API integration (ready - currently using temporary hardcoded data while backend is being developed)
 - 🔜 Save to Adobe Libraries
 - 🔜 Export gradients (CSS, JSON)
+
+### 📝 Current Status
+
+**Data Source:** 
+- **Temporary:** 34 hardcoded gradients (placeholder while backend API is being developed)
+- **Production Ready:** API endpoint integration (`/api/color/gradients`) - will automatically switch when backend is available
+
+The block is architected to work with the backend API. The hardcoded data is only a temporary fallback for development/testing purposes.
 
 ---
 

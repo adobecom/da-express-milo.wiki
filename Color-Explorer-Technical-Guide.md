@@ -33,6 +33,17 @@ The Color Explorer block is a flexible, multi-variant component for displaying c
 - **strips**: Displays color palette strips (future)
 - **extract**: Image color extraction (future)
 
+### Data Source Status
+
+**Current Implementation:**
+- Uses temporary hardcoded gradients (34 items) as a placeholder
+- This is **temporary** - the block is designed to work with the backend API
+
+**Production Ready:**
+- API endpoint integration (`/api/color/gradients`) is implemented
+- Will automatically switch to API when backend is available
+- Falls back to hardcoded data only if API is unavailable
+
 ### Key Features
 
 - ✅ Mobile-first responsive design
@@ -76,6 +87,8 @@ Add the block to your HTML:
   <!-- Block will be decorated automatically -->
 </div>
 ```
+
+**Note:** Currently uses temporary hardcoded gradients while waiting for backend API. The block will automatically use the API endpoint (`/api/color/gradients`) when the backend is ready.
 
 ### With Configuration
 
@@ -209,7 +222,7 @@ Provides shared functionality for all renderers.
 
 ### Data Service: `createColorDataService(config)`
 
-Manages data fetching, caching, and filtering.
+Manages data fetching, caching, and filtering. Designed to work with backend API, with temporary hardcoded fallback.
 
 **Parameters:**
 - `config` (Object): Service configuration
@@ -217,7 +230,9 @@ Manages data fetching, caching, and filtering.
   - `apiEndpoint` (string): API endpoint URL
 
 **Returns:** Service API object with:
-- `fetch(filters)`: Fetch data (returns Promise)
+- `fetch(filters)`: Fetch data from API (returns Promise)
+  - **Current:** Falls back to hardcoded gradients if API unavailable
+  - **Production:** Will use API endpoint when backend is ready
 - `search(query)`: Search cached data
 - `filter(criteria)`: Filter cached data
 - `clearCache()`: Clear cached data
@@ -228,12 +243,18 @@ import { createColorDataService } from './services/createColorDataService.js';
 
 const dataService = createColorDataService({
   variant: 'gradients',
-  apiEndpoint: '/api/color/gradients'
+  apiEndpoint: '/api/color/gradients'  // Will be used when backend is ready
 });
 
+// Currently returns hardcoded data (temporary)
+// Will automatically switch to API when backend is available
 const data = await dataService.fetch();
 const filtered = dataService.filter({ type: 'linear' });
 ```
+
+**Data Source Priority:**
+1. **Primary:** API endpoint (`/api/color/gradients`) - when backend is ready
+2. **Fallback:** Hardcoded gradients (temporary placeholder)
 
 ---
 
@@ -732,6 +753,8 @@ console.log('All gradients:', renderer.getAllGradients());
   coreColors: ['#FF6B6B', '#FFF96B']  // Optional: Core colors array
 }
 ```
+
+**Note:** This structure matches the expected API response format. The backend API should return an array of gradient objects in this format.
 
 ### Data Transformation
 
