@@ -1,106 +1,63 @@
-# Color Explorer - Planning Documentation
+# da-express-milo Wiki
 
-Welcome to the Color Explorer Planning Wiki! This wiki contains comprehensive planning documentation for the Color Page Revamp project.
-
----
-
-## Quick Navigation
-
-### 📊 Planning Overview
-- **[Color Master Plan](Color-Master-Plan)** - Complete project overview with all 18 epics, timelines, and dependencies
-- **[Epic Breakdown Prioritized](Epic-Breakdown-Prioritized)** - Detailed user stories, tasks, and sprint planning
-- **[Epic LOE Summary](Epic-LOE-Summary)** - Level of effort estimates and timeline calculations
-
-### 📈 Visual Documentation
-- **[Epic Flowcharts Index](Epic-Flowcharts-Index)** - Flowchart links for all epics
-- **[Epic Dependencies With Links](Epic-Dependencies-With-Links)** - Dependency mapping with flowchart links
-- **[Components By Figma Pages](Components-By-Figma-Pages)** - Figma design to component mapping
-
-### 🎫 Jira Integration
-- **[Color Page Revamp Epics](Color-Page-Revamp-Epics)** - All Jira epic tickets and descriptions
+Welcome to the da-express-milo project wiki!
 
 ---
 
-## Project Status
+## 📚 Documentation
 
-**Current Status:** Epic 0.1 Complete ✅ | Epic 0.2 (PLG) 🔄 In Progress | Epic 3.1 (Frontend) 🔄 In Progress
+### 🎨 Color Project
+- **[Color Planning Overview](Color-Planning-Overview)** - Complete planning documentation for Color Page Revamp
+  - 18 epics, 107 days MVP (11 sprints)
+  - Phase 0: Planning Complete ✅ | Data Service In Progress 🔄
+  - Phase 1-4: Foundation, Components, Pages, Docs
 
-**Timeline:**
-- **MVP:** 107 days (11 sprints / ~5.5 months)
-- **Full Scope:** 119 days (12 sprints / ~6 months)
-- **Time Saved:** 12 days by deferring Epic 1.1 & 1.2
+### 🏗️ Architecture
+- **[Color: General Architecture](Color:-General-Architecture)** - System architecture overview
+- **[Color: Component Architecture](Color:-Component-Architecture)** - Component structure and patterns
 
----
+### 📖 Technical Guides
+- **[Color Explorer Technical Guide](Color-Explorer-Technical-Guide)** - Implementation details
+- **[Color Explorer Gradients](Color-Explorer-Gradients)** - Gradients feature documentation
+- **[Video Optimization Technical Guide](Video-Optimization-Technical-Guide)** - Video optimization patterns
 
-## Phase Overview
-
-### 🔵 Phase 0: Foundation & Planning
-- **Epic 0.1:** Project Planning & Documentation ✅ Complete (~2 weeks)
-- **Epic 0.2:** Data Service & API Infrastructure 🔄 In Progress (PLG Team)
-  - Branch: [`color-service-layer`](https://github.com/adobecom/da-express-milo/tree/color-service-layer)
-  - **BLOCKS ALL FRONTEND FEATURES**
-
-### 🔴 Phase 1: Foundation Infrastructure (19 days, 7 MVP)
-- Epic 1.1: Color Navigation (6d) ⚠️ NOT MVP
-- Epic 1.2: Color Home (6d) ⚠️ NOT MVP
-- Epic 1.3: Authentication (7d) ✅ MVP
-
-### 🔴 Phase 2: Shared UI Components (41 days) ✅ MVP - CRITICAL PATH
-- Epic 2.0: Floating Toolbar (5-7d) → Blocks Epic 2.1
-- Epic 2.1: Modal/Drawer System (8d)
-- Epic 2.2: Enhanced Filters (5d) 🔄 In Progress
-- Epic 2.3: Search Component (6d)
-- Epic 2.4: Image Upload (5d)
-- Epic 2.5: CC Libraries Service (9d)
-- Epic 2.6: Share & Download (7d)
-
-### 🟡 Phase 3: Feature Pages (55 days) ✅ MVP
-- Epic 3.1: Explore Page (14d) 🔄 In Progress
-- Epic 3.2: Extract Page (13d)
-- Epic 3.3: Color Wheel (12d)
-- Epic 3.4: Contrast Checker (7d)
-- Epic 3.5: Color Blindness Simulator (9d)
-
-### 🔵 Phase 4: Documentation (4 days) ✅ MVP
-- Epic 4.1: Variables Cheatsheet (4d)
+### 🔧 Maintenance
+- **[Frictionless Consolidation](Frictionless-Consolidation)** - Tech debt tracking
 
 ---
 
-## Key External Links
+## 🚀 Quick Links
 
-### Figma Design
-- [Final Color Expansion Design Spec](https://www.figma.com/design/mcJuQTxJdWsL0dMmqaecpn/Final-Color-Expansion-CCEX-221263?node-id=5533-156861)
-- [Epic Dependencies Visual Board](https://www.figma.com/board/09JHA8g1dyO0LR6Y6lBNlv/Epic-Dependencies-and-Development-Sequence?node-id=1-24)
+### External Resources
+- [GitHub Repository](https://github.com/adobecom/da-express-milo)
+- [Figma Design Specs](https://www.figma.com/design/mcJuQTxJdWsL0dMmqaecpn/Final-Color-Expansion-CCEX-221263?node-id=5533-156861)
+- [Jira Project Board](https://jira.corp.adobe.com/)
 
-### Jira
-- [MWPW-187074](https://jira.corp.adobe.com/browse/MWPW-187074) - Floating Toolbar (Epic 2.0) ⚠️ Blocks 2.1
-- [MWPW-185800](https://jira.corp.adobe.com/browse/MWPW-185800) - Modal/Drawer (Epic 2.1)
-- [MWPW-184634](https://jira.corp.adobe.com/browse/MWPW-184634) - Explore Page (Epic 3.1) 🔄 In Progress
-- [MWPW-186594](https://jira.corp.adobe.com/browse/MWPW-186594) - Filters (Epic 2.2) 🔄 In Progress
-
-### GitHub
-- [Planning Documents (GitHub)](https://github.com/adobecom/da-express-milo/tree/main/dev/01-planning)
-- [`color-service-layer` Branch](https://github.com/adobecom/da-express-milo/tree/color-service-layer)
+### Active Work
+- 🔄 **[Color Service Layer Branch](https://github.com/adobecom/da-express-milo/tree/color-service-layer)** - Epic 0.2 (PLG Team)
+- 🔄 **Explore Page** - Epic 3.1 (Frontend Team)
+- 🔄 **Enhanced Filters** - Epic 2.2 (Frontend Team)
 
 ---
 
-## Technical Documentation
+## 👥 Teams & Ownership
 
-### Architecture & Implementation
-- [Color: General Architecture](Color:-General-Architecture) - System architecture overview
-- [Color: Component Architecture](Color:-Component-Architecture) - Component structure and patterns
-- [Color Explorer Technical Guide](Color-Explorer-Technical-Guide) - Implementation details
-- [Color Explorer Gradients](Color-Explorer-Gradients) - Gradients feature documentation
-
-### Other Technical Guides
-- [Video Optimization Technical Guide](Video-Optimization-Technical-Guide)
-- [Frictionless Consolidation](Frictionless-Consolidation) - Tech debt tracking
+| Area | Team | Contact |
+|------|------|---------|
+| **Color Planning** | Frontend Team | See planning docs |
+| **Data Service** | PLG Team | color-service-layer branch |
+| **Architecture** | Architecture Team | See architecture docs |
 
 ---
 
-## Contact & Ownership
+## 📝 Contributing
 
-**Maintained by:** Frontend Team  
-**Last Updated:** 2026-02-02
+For updates to this wiki:
+1. Clone the wiki: `git clone https://github.com/adobecom/da-express-milo.wiki.git`
+2. Make changes locally
+3. Push to update: `git push origin master`
 
-For questions or updates, refer to the planning documents or reach out to the project team.
+---
+
+**Last Updated:** 2026-02-02  
+**Maintained by:** Engineering Teams
