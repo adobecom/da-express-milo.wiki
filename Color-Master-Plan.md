@@ -37,9 +37,8 @@
 
 | Scope | Timeline | Sprints | What's Excluded |
 |-------|----------|---------|-----------------|
-| **Full Scope** | 119 days (~6 months) | 12 sprints | Everything included |
-| **MVP Only** | 107 days (~5.5 months) | 11 sprints | ❌ Epic 1.1 (Nav) & 1.2 (Home) |
-| **Time Saved** | 12 days (~2 weeks) | 1 sprint | Defer 2 non-critical epics |
+| **Full Scope** | 120-121 days (~6 months) | 12 sprints | Everything included |
+| **MVP Only** | 108-109 days (~5.5 months) | 11 sprints | ❌ Epic 1.1 (Nav) & 1.2 (Home) |
 
 ---
 
@@ -50,10 +49,10 @@
     ├─ Epic 0.1: Planning & Documentation (✅ Complete) - Frontend Team
     └─ Epic 0.2: Data Service & API (🔄 In Progress) - PLG Team → BLOCKS ALL ↓
 
-🔴 PHASE 1: Foundation (19 days, 7 MVP)
+🔴 PHASE 1: Foundation (20-21 days, 8-9 MVP)
     ├─ Epic 1.1: Navigation (6d) ⚠️ NOT MVP
     ├─ Epic 1.2: Home (6d) ⚠️ NOT MVP
-    └─ Epic 1.3: Auth (7d) ✅ MVP
+    └─ Epic 1.3: Auth (8-9d) ✅ MVP
 
 🔴 PHASE 2: Shared Components (41 days) ✅ MVP - CRITICAL PATH
     ├─ Epic 2.0: Toolbar (5-7d) → Blocks 2.1
@@ -119,8 +118,8 @@
 |------|----------|-----|--------|-----|-------|
 | **1.1: Color Navigation** | 🟡 Medium | 6 days | 📋 Not Started | ⚠️ **NOT MVP** | Simplified GNAV sufficient. [Flowchart](https://www.figma.com/online-whiteboard/create-diagram/67742b74-972d-49d3-9a8c-154276b86c7d) |
 | **1.2: Color Home** | 🟡 Medium | 6 days | 📋 Not Started | ⚠️ **NOT MVP** | Entire page deferred post-launch. [MWPW-186752](https://jira.corp.adobe.com/browse/MWPW-186752) |
-| **1.3: Authentication** | 🔴 Critical | 7 days | 📋 Not Started | ✅ **REQUIRED** | Unblocks CC Libraries (Epic 2.5). [Flowchart](https://www.figma.com/online-whiteboard/create-diagram/23a2cb79-f1a8-4f4a-9ae0-ace2fb071f29) |
-| **Phase 1 Total** | | **19 days** | | **7 days MVP** | |
+| **1.3: Authentication** | 🔴 Critical | 8-9 days | 📋 Not Started | ✅ **REQUIRED** | Auth service, YOLO modal, auth guard, component states. [Flowchart](https://www.figma.com/online-whiteboard/create-diagram/23a2cb79-f1a8-4f4a-9ae0-ace2fb071f29) |
+| **Phase 1 Total** | | **20-21 days** | | **8-9 days MVP** | |
 
 ---
 
@@ -199,16 +198,16 @@ All pages are equal importance - 5 standalone pages with integrated toolbars and
 
 **Assumptions:** 2-week sprints (10 working days), 1 developer full-time, no external blockers
 
-| Scope | Days | Sprints | Months | Time Saved |
-|-------|------|---------|--------|------------|
-| **Full Scope** | 119 days | 12 sprints | ~6 months | - |
-| **MVP Only** | 107 days | 11 sprints | ~5.5 months | 2 weeks |
+| Scope | Days | Sprints | Months |
+|-------|------|---------|--------|
+| **Full Scope** | 120-121 days | 12 sprints | ~6 months |
+| **MVP Only** | 108-109 days | 11 sprints | ~5.5 months |
 
 ### Summary by Priority
 
 | Priority | Total LOE | MVP LOE | Impact |
 |----------|-----------|---------|--------|
-| 🔴 **Critical** | 60 days | 48 days | Phase 1 (7 MVP) + Phase 2 (41) |
+| 🔴 **Critical** | 61-62 days | 49-50 days | Phase 1 (8-9 MVP) + Phase 2 (41) |
 | 🟡 **High** | 55 days | 55 days | Phase 3 (All MVP - 5 pages) |
 | 🔵 **Low** | 4 days | 4 days | Phase 4 (All MVP) |
 
