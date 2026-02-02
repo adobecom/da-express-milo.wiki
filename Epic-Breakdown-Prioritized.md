@@ -1,4 +1,4 @@
-# Epic Breakdown - Color Explorer Pages
+
 ## Prioritized by Dependencies & Shared Components
 
 **Last Updated:** 2026-02-02  
