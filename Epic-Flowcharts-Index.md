@@ -1,4 +1,3 @@
-# Epic Flowcharts Index
 ## All 16 Epics - Visual Flowcharts
 
 **Last Updated:** 2026-02-02  
