@@ -7,7 +7,7 @@ This wiki contains technical documentation for the da-express-milo project.
 ## Color Planning Documentation
 
 For Color Page Revamp planning documentation, see:
-- **[Color Planning Overview](Color-Planning-Overview)** - Complete Color project documentation
+- **[Color: Planning Overview](Color:-Planning-Overview)** - Complete Color project documentation
 
 ---
 
@@ -20,4 +20,4 @@ For Color Page Revamp planning documentation, see:
 ---
 
 **Maintained by:** Frontend Team  
-**Last Updated:** 2026-02-02
+**Last Updated:** 2026-02-03
