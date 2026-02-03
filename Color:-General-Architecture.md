@@ -40,8 +40,14 @@ Five **separate, independent blocks** (one per page type) with a shared componen
                           │
                           ▼
 ┌──────────────────────────────────────────────────────────────┐
+│  Supporting Blocks (Used by Multiple Pages)                  │
+│  └─ search-bar          (Search/filter for Explore pages)    │
+└──────────────────────────────────────────────────────────────┘
+                          │
+                          ▼
+┌──────────────────────────────────────────────────────────────┐
 │  Shared Component Library (scripts/color-shared/)            │
-│  ├─ components/         (Toolbar, Filters, Search)           │
+│  ├─ components/         (Toolbar, Filters, Modal)            │
 │  ├─ renderers/          (Palette & Gradient Renderers)       │
 │  ├─ modal/              (Modal System)                       │
 │  ├─ services/           (Data, Auth)                         │
@@ -86,6 +92,53 @@ express/code/blocks/
 ```
 
 **Total Block Code:** ~1,280 LOC + 500 LOC shared components
+
+---
+
+## 🔌 **Supporting Blocks**
+
+### **Search Bar Block (search-bar/)**
+
+**Purpose:** Provides search and filtering functionality for Color Explore pages  
+**Epic:** MWPW-185797  
+**Status:** 🔄 In Review (PR #104)
+
+**Used By:**
+- ✅ `color-explore` (Palettes variant)
+- ✅ `color-explore` (Gradients variant)
+- ❌ Not used by: `color-extract`, `color-wheel`, `contrast-checker`, `color-blindness`
+
+**Key Features:**
+- Search input with autocomplete
+- Suggestions dropdown
+- Deep linking (URL query params)
+- Sticky/floating behavior
+- Event-driven API (loose coupling)
+
+**Integration Pattern:**
+```javascript
+// Palettes Page
+<div class="search-bar">
+  <!-- Config via authoring -->
+</div>
+<div class="color-explore strips">
+  <!-- Palette grid -->
+</div>
+
+// color-explore.js listens to events
+searchBar.addEventListener('floating-search:submit', (e) => {
+  const { query } = e.detail;
+  filterResults(query);
+});
+```
+
+**Architecture Benefits:**
+- ✅ **Independent block** - Can be placed on page separately
+- ✅ **Event-driven** - Loose coupling with `color-explore` block
+- ✅ **Reusable** - Shared across Palettes and Gradients variants
+- ✅ **Deep linking** - URL query params for shareable searches
+
+**See:** [Search Marquee Code Review](/dev/SEARCH_MARQUEE_CODE_REVIEW.md) for detailed analysis.
 
 ---
 
@@ -217,11 +270,31 @@ express/code/scripts/color-shared/
 - `strips` or `palettes` - Palette cards with horizontal color swatches
 
 **Key Features:**
+- **Search integration** - Uses `search-bar` block (MWPW-185797)
 - Filters (type, category, time)
-- Search functionality
 - Load more pagination
 - Modal integration (view details)
 - Floating toolbar (sticky variant)
+
+**Search Integration:**
+```javascript
+// Listens to search-bar events
+searchBar.addEventListener('floating-search:submit', async (e) => {
+  const { query } = e.detail;
+  searchBar.floatingSearchAPI.setFetching(true);
+  
+  try {
+    const results = await fetchColorData({ query, type: variant });
+    renderResults(results);
+  } finally {
+    searchBar.floatingSearchAPI.setFetching(false);
+  }
+});
+
+searchBar.addEventListener('floating-search:clear', () => {
+  resetResults();
+});
+```
 
 **Code Structure:**
 ```javascript
