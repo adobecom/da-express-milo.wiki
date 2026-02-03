@@ -166,44 +166,6 @@ Dynamic SVG Preview Gallery that displays marketing materials (posters, social g
 
 ---
 
-### Epic 2.9: Palette Builder Component ⭐ NEW
-**Figma Page:** [Palette Builder Component](https://www.figma.com/design/mcJuQTxJdWsL0dMmqaecpn/Final-Color-Expansion-CCEX-221263?node-id=6946-473902&m=dev)
-
-**Components:**
-- `createPaletteBuilder.js` - Main palette builder component
-- `createBaseColorTab.js` - Base color picker tab
-- `createImageTab.js` - Image upload tab
-- `createColorWheelTab.js` - Color wheel tab
-- `palette-builder.css` - Palette builder styles
-
-**Jira Ticket:** [MWPW-186675](https://jira.corp.adobe.com/browse/MWPW-186675)  
-**Status:** 📋 Not Started  
-**LOE:** 6 days  
-**Priority:** 🟡 High
-
-**Used By:**
-- ✅ **Color Wheel page** (Epic 3.3, MWPW-186674) - Entry point for palette generation
-
-**Why Important:**
-Complex inline component that allows users to create color palettes using three different starting methods: **Base Color** (2D gradient picker + hue slider), **Image** (upload & extract), or **Color Wheel** (interactive wheel). Built as a shared component following the project philosophy: "Everything is a component" - we don't predict future reuse, we architect for it.
-
-**Features:**
-- **Base Color Tab:** 2D gradient picker, hue slider, hex input, RGB/HSL/HEX conversion, color lock
-- **Image Tab:** Integration with Epic 2.4 (Image Upload), drag & drop, file validation, color extraction
-- **Color Wheel Tab:** Interactive wheel with draggable selector, real-time preview
-- Tab management with keyboard navigation (Arrow keys, Tab, Enter)
-- ARIA attributes for full accessibility
-- Mobile-first responsive design
-
-**Dependencies:**
-- Epic 2.4: Image Upload Component (for Image tab)
-- Color Wheel component (for Color Wheel tab, part of Epic 3.3)
-
-**Blocks:**
-- Epic 3.3: Color Wheel Page
-
----
-
 ## 🟡 Core Feature Components (Phase 3)
 
 ### Explore Page - Gradients
@@ -253,12 +215,46 @@ Complex inline component that allows users to create color palettes using three 
 ### Color Wheel Page
 **Figma Page:** [Color Wheel](https://www.figma.com/design/mcJuQTxJdWsL0dMmqaecpn/Final-Color-Expansion-CCEX-221263)  
 **Epic:** [MWPW-186674](https://jira.corp.adobe.com/browse/MWPW-186674) - JDI | Color Page Revamp | Color Wheel Page (Integration)  
-**Status:** 📋 To Do
+**Status:** 📋 To Do  
+**LOE:** 17 days (includes Palette Builder 6 days)
+
+**Page-Specific Components:**
+
+#### Palette Builder Component
+**Figma Page:** [Palette Builder Component](https://www.figma.com/design/mcJuQTxJdWsL0dMmqaecpn/Final-Color-Expansion-CCEX-221263?node-id=6946-473902&m=dev)  
+**Jira Ticket:** [MWPW-186675](https://jira.corp.adobe.com/browse/MWPW-186675)  
+**LOE:** 6 days  
+**Built Into:** Epic 3.3 (Color Wheel page)
+
+**Components:**
+- `createPaletteBuilder.js` - Main palette builder component
+- `createBaseColorTab.js` - Base color picker tab
+- `createImageTab.js` - Image upload tab
+- `createColorWheelTab.js` - Color wheel tab
+- `palette-builder.css` - Palette builder styles
+
+**Why Part of Epic 3.3:**
+Only used on Color Wheel page (not a true shared component). Complex inline component that allows users to create color palettes using three different starting methods: **Base Color** (2D gradient picker + hue slider), **Image** (upload & extract), or **Color Wheel** (interactive wheel). Built modularly in `/components/palette-builder/` for future reusability if needed.
+
+**Features:**
+- **Base Color Tab:** 2D gradient picker, hue slider, hex input, RGB/HSL/HEX conversion, color lock
+- **Image Tab:** Integration with Epic 2.4 (Image Upload), drag & drop, file validation, color extraction
+- **Color Wheel Tab:** Interactive wheel with draggable selector, real-time preview
+- Tab management with keyboard navigation (Arrow keys, Tab, Enter)
+- ARIA attributes for full accessibility
+- Mobile-first responsive design
+
+**Dependencies:**
+- Epic 2.4: Image Upload Component (for Image tab)
+
+---
 
 **Shared Components Used:**
 - Epic 2.7: Palette Strips Renderer - `createStripsRenderer.js` (for palette display)
+- Epic 2.8: Color Bento Component - `createColorBento.js` (for live preview)
 - Epic 2.0: Floating Toolbar (MWPW-187074)
 - Epic 2.1: Modal/Drawer System (MWPW-185800)
+- Epic 2.4: Image Upload Component (for Palette Builder Image tab)
 
 ---
 
