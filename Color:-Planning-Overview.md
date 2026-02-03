@@ -7,17 +7,17 @@ Welcome to the Color Explorer Planning Wiki! This wiki contains comprehensive pl
 ## Quick Navigation
 
 ### 📊 Planning Overview
-- **[Color Master Plan](Color-Master-Plan)** - Complete project overview with all 18 epics, timelines, and dependencies
+- **[Color: Master Plan](Color:-Master-Plan)** - Complete project overview with all 17 epics, timelines, and dependencies
 - **[Epic Breakdown Prioritized](Epic-Breakdown-Prioritized)** - Detailed user stories, tasks, and sprint planning
 - **[Epic LOE Summary](Epic-LOE-Summary)** - Level of effort estimates and timeline calculations
 
 ### 📈 Visual Documentation
 - **[Epic Flowcharts Index](Epic-Flowcharts-Index)** - Flowchart links for all epics
 - **[Epic Dependencies With Links](Epic-Dependencies-With-Links)** - Dependency mapping with flowchart links
-- **[Components By Figma Pages](Components-By-Figma-Pages)** - Figma design to component mapping
+- **[Color: Components By Figma Pages](Color:-Components-By-Figma-Pages)** - Figma design to component mapping
 
 ### 🎫 Jira Integration
-- **[Color Page Revamp Epics](Color-Page-Revamp-Epics)** - All Jira epic tickets and descriptions
+- **[Color: Page Revamp Epics](Color:-Page-Revamp-Epics)** - All Jira epic tickets and descriptions
 
 ---
 
@@ -26,8 +26,8 @@ Welcome to the Color Explorer Planning Wiki! This wiki contains comprehensive pl
 **Current Status:** Epic 0.1 Complete ✅ | Epic 0.2 (PLG) 🔄 In Progress | Epic 3.1 (Frontend) 🔄 In Progress
 
 **Timeline:**
-- **MVP:** 107 days (11 sprints / ~5.5 months)
-- **Full Scope:** 119 days (12 sprints / ~6 months)
+- **MVP:** 109-110 days (11 sprints / ~5.5 months)
+- **Full Scope:** 121-122 days (12 sprints / ~6 months)
 - **Time Saved:** 12 days by deferring Epic 1.1 & 1.2
 
 ---
@@ -40,13 +40,14 @@ Welcome to the Color Explorer Planning Wiki! This wiki contains comprehensive pl
   - Branch: [`color-service-layer`](https://github.com/adobecom/da-express-milo/tree/color-service-layer)
   - **BLOCKS ALL FRONTEND FEATURES**
 
-### 🔴 Phase 1: Foundation Infrastructure (19 days, 7 MVP)
+### 🔴 Phase 1: Foundation Infrastructure (20-21 days, 8-9 MVP)
 - Epic 1.1: Color Navigation (6d) ⚠️ NOT MVP
 - Epic 1.2: Color Home (6d) ⚠️ NOT MVP
-- Epic 1.3: Authentication (7d) ✅ MVP
+- Epic 1.3: Authentication (8-9d) ✅ MVP
 
-### 🔴 Phase 2: Shared UI Components (41 days) ✅ MVP - CRITICAL PATH
-- Epic 2.0: Floating Toolbar (5-7d) → Blocks Epic 2.1
+### 🔴 Phase 2: Shared UI Components (48 days) ✅ MVP - CRITICAL PATH
+- Epic 2.0: Floating Toolbar (5-7d) → Blocks Epic 2.7
+- Epic 2.7: Palette & Gradient Renderers (7d) ⭐ NEW → Blocks Epic 2.1 & Phase 3
 - Epic 2.1: Modal/Drawer System (8d)
 - Epic 2.2: Enhanced Filters (5d) 🔄 In Progress
 - Epic 2.3: Search Component (6d)
@@ -54,12 +55,12 @@ Welcome to the Color Explorer Planning Wiki! This wiki contains comprehensive pl
 - Epic 2.5: CC Libraries Service (9d)
 - Epic 2.6: Share & Download (7d)
 
-### 🟡 Phase 3: Feature Pages (55 days) ✅ MVP
-- Epic 3.1: Explore Page (14d) 🔄 In Progress
-- Epic 3.2: Extract Page (13d)
-- Epic 3.3: Color Wheel (12d)
+### 🟡 Phase 3: Feature Pages (49 days) ✅ MVP
+- Epic 3.1: Explore Page (11d) 🔄 In Progress
+- Epic 3.2: Extract Page (12d)
+- Epic 3.3: Color Wheel (11d)
 - Epic 3.4: Contrast Checker (7d)
-- Epic 3.5: Color Blindness Simulator (9d)
+- Epic 3.5: Color Blindness Simulator (8d)
 
 ### 🔵 Phase 4: Documentation (4 days) ✅ MVP
 - Epic 4.1: Variables Cheatsheet (4d)
@@ -89,8 +90,8 @@ Welcome to the Color Explorer Planning Wiki! This wiki contains comprehensive pl
 ### Architecture & Implementation
 - [Color: General Architecture](Color:-General-Architecture) - System architecture overview
 - [Color: Component Architecture](Color:-Component-Architecture) - Component structure and patterns
-- [Color Explorer Technical Guide](Color-Explorer-Technical-Guide) - Implementation details
-- [Color Explorer Gradients](Color-Explorer-Gradients) - Gradients feature documentation
+- [Color: Explorer Technical Guide](Color:-Explorer-Technical-Guide) - Implementation details
+- [Color: Explorer Gradients](Color:-Explorer-Gradients) - Gradients feature documentation
 
 ### Other Technical Guides
 - [Video Optimization Technical Guide](Video-Optimization-Technical-Guide)
@@ -101,6 +102,6 @@ Welcome to the Color Explorer Planning Wiki! This wiki contains comprehensive pl
 ## Contact & Ownership
 
 **Maintained by:** Frontend Team  
-**Last Updated:** 2026-02-02
+**Last Updated:** 2026-02-03
 
 For questions or updates, refer to the planning documents or reach out to the project team.

@@ -232,7 +232,7 @@ All pages are equal importance - 5 standalone pages with integrated toolbars and
 - **[MWPW-185800](https://jira.corp.adobe.com/browse/MWPW-185800)** - Modal/Drawer (Epic 2.1)
 - **[MWPW-184634](https://jira.corp.adobe.com/browse/MWPW-184634)** - Explore Page (Epic 3.1) 🔄 In Progress
 - **[MWPW-186594](https://jira.corp.adobe.com/browse/MWPW-186594)** - Filters (Epic 2.2) 🔄 In Progress
-- **[Color Page Revamp Epics](Color-Page-Revamp-Epics)** - All Jira Epics
+- **[Color: Page Revamp Epics](Color:-Page-Revamp-Epics)** - All Jira Epics
 
 ### Branches
 - **[`color-service-layer`](https://github.com/adobecom/da-express-milo/tree/color-service-layer)** - Epic 0.2 Data Service (PLG Team)
@@ -241,11 +241,11 @@ All pages are equal importance - 5 standalone pages with integrated toolbars and
 - **[Epic Flowcharts Index](Epic-Flowcharts-Index)** - All epic flowcharts
 - **[Epic Breakdown Prioritized](Epic-Breakdown-Prioritized)** - Detailed user stories & tasks
 - **[Epic LOE Summary](Epic-LOE-Summary)** - Detailed LOE calculations
-- **[Components By Figma Pages](Components-By-Figma-Pages)** - Component mapping
+- **[Color: Components By Figma Pages](Color:-Components-By-Figma-Pages)** - Component mapping
 - **[Epic Dependencies With Links](Epic-Dependencies-With-Links)** - Dependency mapping
 
 ---
 
-**Last Updated:** 2026-02-02  
+**Last Updated:** 2026-02-03  
 **Maintained by:** Frontend Team  
 **Current Status:** Epic 0.1 Complete ✅, Epic 0.2 (PLG) 🔄 In Progress, Epic 3.1 (Frontend) 🔄 In Progress
