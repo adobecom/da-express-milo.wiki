@@ -1,7 +1,5 @@
-# Epic Dependencies and Development Sequence
 ## With Links to Individual Epic Flowcharts
 
-**Last Updated:** 2026-02-03  
 **Main Dependency Diagram:** [Epic Dependencies and Development Sequence](https://www.figma.com/board/09JHA8g1dyO0LR6Y6lBNlv/Epic-Dependencies-and-Development-Sequence?node-id=0-1&p=f&t=HXer3s29fRPzszRk-0)
 
 **MVP Scope Update:**
