@@ -499,12 +499,11 @@ export default async function decorate(block) {
 - [Color Planning Overview](https://github.com/adobecom/da-express-milo/wiki/Color-Planning-Overview)
 
 ### **Architecture:**
-- [Components By Figma Pages](https://github.com/adobecom/da-express-milo/wiki/Components-By-Figma-Pages)
+- [Color: Components By Figma Pages](https://github.com/adobecom/da-express-milo/wiki/Color:-Components-By-Figma-Pages)
 - [Color: Component Architecture](https://github.com/adobecom/da-express-milo/wiki/Color:-Component-Architecture)
 
 ### **Technical Guides:**
-- [Color Explorer Technical Guide](https://github.com/adobecom/da-express-milo/wiki/Color-Explorer-Technical-Guide)
-- Architecture Comparison (in `/dev` folder)
+- [Color: Explorer Gradients](https://github.com/adobecom/da-express-milo/wiki/Color:-Explorer-Gradients)
 - Multi-Block Implementation Guide (in `/dev` folder)
 
 ---

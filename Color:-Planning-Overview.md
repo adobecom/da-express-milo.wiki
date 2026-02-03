@@ -90,7 +90,6 @@ Welcome to the Color Explorer Planning Wiki! This wiki contains comprehensive pl
 ### Architecture & Implementation
 - [Color: General Architecture](Color:-General-Architecture) - System architecture overview
 - [Color: Component Architecture](Color:-Component-Architecture) - Component structure and patterns
-- [Color: Explorer Technical Guide](Color:-Explorer-Technical-Guide) - Implementation details
 - [Color: Explorer Gradients](Color:-Explorer-Gradients) - Gradients feature documentation
 
 ### Other Technical Guides
