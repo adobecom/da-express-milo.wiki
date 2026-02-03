@@ -1,8 +1,5 @@
 # Epic LOE (Level of Effort) Summary
 
-**Last Updated:** 2026-02-02  
-**Source:** `dev/01-planning/EPIC_BREAKDOWN_PRIORITIZED.md`
-
 **MVP Scope Update:**
 - ⚠️ **Epic 1.1 & 1.2 are NOT MVP** - Simplified versions sufficient for initial launch
 
