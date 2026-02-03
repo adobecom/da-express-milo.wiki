@@ -1,27 +1,20 @@
 # Color Page Revamp - Epic Tickets List
+## All "JDI | Color Page Revamp" Epic Tickets
 
-All "JDI | Color Page Revamp" Epic Tickets
+**Last Updated:** 2026-02-03
 
-**Last Updated:** 2026-02-02
-
----
-
-## Phase 0 - Data Service (PLG Team)
-
-- 🔵 **Epic 0.2: Data Service & API Infrastructure** - 🔄 In Progress
+**Phase 0 - Data Service (PLG Team):**
+- 🔵 **Epic 1.0: Data Service & API Infrastructure** - 🔄 In Progress
 - **Branch:** [`color-service-layer`](https://github.com/adobecom/da-express-milo/tree/color-service-layer)
 - **Blocks:** All frontend feature epics
 
----
-
-## MVP Scope Update
-
+**MVP Scope Update:**
 - ⚠️ **Epic 1.1: Color Navigation** (MWPW-186895) - **NOT MVP** (Simplified GNAV integration sufficient)
 - ⚠️ **Epic 1.2: Color Home** (MWPW-186752, MWPW-186894) - **NOT MVP** (Entire page not in MVP scope)
 
 ---
 
-## Epic Tickets Summary
+## 📋 Epic Tickets Summary
 
 | # | Epic Ticket | Summary | Status | Priority |
 |---|-------------|---------|--------|----------|
@@ -38,13 +31,12 @@ All "JDI | Color Page Revamp" Epic Tickets
 
 ---
 
-## Active Epics (In Progress / To Do)
+## 🔄 Active Epics (In Progress / To Do)
 
-### 1. Explore Page (Epic 3.1)
+### 1. Explore Page
 **Epic:** [MWPW-184634](https://jira.corp.adobe.com/browse/MWPW-184634)  
 **Status:** 🔄 In Progress  
-**Summary:** JDI | Color Page Revamp | Explore page (integration)  
-**LOE:** 14 days
+**Summary:** JDI | Color Page Revamp | Explore page (integration)
 
 **Components:**
 - Marquee (MWPW-185797) - In Development
@@ -56,15 +48,12 @@ All "JDI | Color Page Revamp" Epic Tickets
 - Cool Banner Dark (MWPW-186819) - Ready for Sprint
 - Spectrum Web Components (MWPW-185805) - Done
 
-**Dependencies:** Epic 2.0, 2.1, 2.2, 2.3, 2.5, 2.6
-
 ---
 
-### 2. Extract Page (Epic 3.2)
+### 2. Extract Page
 **Epic:** [MWPW-185872](https://jira.corp.adobe.com/browse/MWPW-185872)  
 **Status:** 📋 To Do  
-**Summary:** JDI | Color Page Revamp | Extract page (Integration)  
-**LOE:** 13 days
+**Summary:** JDI | Color Page Revamp | Extract page (Integration)
 
 **Components:**
 - Upload Marquee (MWPW-186590) - To Groom
@@ -72,65 +61,52 @@ All "JDI | Color Page Revamp" Epic Tickets
 - Image Reveal Block (MWPW-186599) - To Groom
 - Long-form Accordion (MWPW-186592) - To Groom
 
-**Dependencies:** Epic 2.0, 2.1, 2.4, 2.5, 2.6
-
 ---
 
-### 3. Color Wheel Page (Epic 3.3)
+### 3. Color Wheel Page
 **Epic:** [MWPW-186674](https://jira.corp.adobe.com/browse/MWPW-186674)  
 **Status:** 📋 To Do  
-**Summary:** JDI | Color Page Revamp | Color Wheel Page (Integration)  
-**LOE:** 12 days
+**Summary:** JDI | Color Page Revamp | Color Wheel Page (Integration)
 
 **Components:**
 - Palette Builder (MWPW-186675) - To Groom
 - Harmony Modal (MWPW-186677) - To Groom
 - Color Bento (MWPW-186676) - To Groom
 
-**Dependencies:** Epic 2.0, 2.1, 2.5, 2.6
-
 ---
 
-### 4. Contrast Checker (Epic 3.4)
+### 4. Contrast Checker
 **Epic:** [MWPW-186710](https://jira.corp.adobe.com/browse/MWPW-186710)  
 **Status:** 📋 To Do  
-**Summary:** JDI | Color Page Revamp | Contrast Checker (Integration)  
-**LOE:** 7 days
+**Summary:** JDI | Color Page Revamp | Contrast Checker (Integration)
 
 **Components:**
 - Contrast Checker Tool (MWPW-186753) - To Groom
 
-**Dependencies:** Epic 2.0 (optional)
-
 ---
 
-### 5. Color Blindness Simulator (Epic 3.5)
+### 5. Color Blindness Checker
 **Epic:** [MWPW-186751](https://jira.corp.adobe.com/browse/MWPW-186751)  
 **Status:** 📋 To Do  
-**Summary:** JDI | Color Page Revamp | Color Blindness checker page (Integration)  
-**LOE:** 9 days
+**Summary:** JDI | Color Page Revamp | Color Blindness checker page (Integration)
 
 **Components:**
 - Color Conflicts (MWPW-186754) - To Groom
 - Color Strip Checker (MWPW-186755) - To Groom
 
-**Dependencies:** Epic 2.0, 2.4
-
 ---
 
-### 6. Color Home Page (Epic 1.2) ⚠️ NOT MVP
+### 6. Color Home Page
 **Epic:** [MWPW-186752](https://jira.corp.adobe.com/browse/MWPW-186752)  
 **Status:** 📋 To Do  
-**Summary:** JDI | Color Page Revamp | Color Home page (Integration)  
-**LOE:** 6 days  
-**MVP Status:** ⚠️ **NOT MVP** - Entire page deferred post-launch
+**Summary:** JDI | Color Page Revamp | Color Home page (Integration)
 
 **Components:**
 - (Component list to be added)
 
 ---
 
-## Completed Epics
+## ✅ Completed Epics
 
 ### 7. Contrast Checker (Duplicate/Alternative)
 **Epic:** [MWPW-186892](https://jira.corp.adobe.com/browse/MWPW-186892)  
@@ -139,7 +115,7 @@ All "JDI | Color Page Revamp" Epic Tickets
 
 ---
 
-### 8. Color Blindness Simulator (Duplicate/Alternative)
+### 8. Color Blindness Simulator
 **Epic:** [MWPW-186893](https://jira.corp.adobe.com/browse/MWPW-186893)  
 **Status:** ✅ Done  
 **Summary:** JDI | Color Page Revamp | Color blindness simulator page (Integration)
@@ -154,16 +130,15 @@ All "JDI | Color Page Revamp" Epic Tickets
 
 ---
 
-### 10. Color Navigation (Epic 1.1) ⚠️ NOT MVP
+### 10. Color Navigation
 **Epic:** [MWPW-186895](https://jira.corp.adobe.com/browse/MWPW-186895)  
 **Status:** ✅ Done  
 **Summary:** JDI | Color Page Revamp | Color navigation (Integration)  
-**LOE:** 6 days  
 **MVP Status:** ⚠️ **NOT MVP** - Simplified GNAV integration sufficient
 
 ---
 
-## Status Summary
+## 📊 Status Summary
 
 | Status | Count | Epics |
 |--------|-------|-------|
@@ -177,7 +152,7 @@ All "JDI | Color Page Revamp" Epic Tickets
 
 ---
 
-## Related PLG Epics
+## 🔗 Related PLG Epics
 
 Each Integration Epic has a corresponding PLG Epic:
 
@@ -192,14 +167,6 @@ Each Integration Epic has a corresponding PLG Epic:
 
 ---
 
-## Related Documentation
-
-- [Color Master Plan](Color-Master-Plan) - Complete project overview
-- [Epic Breakdown Prioritized](Epic-Breakdown-Prioritized) - Detailed user stories & tasks
-- [Epic LOE Summary](Epic-LOE-Summary) - Effort estimates
-
----
-
-**Last Updated:** 2026-02-02  
+**Last Updated:** 2026-01-30  
 **Project:** Color Page Revamp  
 **Pattern:** "JDI | Color Page Revamp"

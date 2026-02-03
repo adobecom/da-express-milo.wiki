@@ -1,7 +1,7 @@
 # Epic Dependencies and Development Sequence
 ## With Links to Individual Epic Flowcharts
 
-**Last Updated:** 2026-02-02  
+**Last Updated:** 2026-02-03  
 **Main Dependency Diagram:** [Epic Dependencies and Development Sequence](https://www.figma.com/board/09JHA8g1dyO0LR6Y6lBNlv/Epic-Dependencies-and-Development-Sequence?node-id=0-1&p=f&t=HXer3s29fRPzszRk-0)
 
 **MVP Scope Update:**
@@ -146,6 +146,32 @@ This document maps each epic in the dependency diagram to its detailed flowchart
 
 ---
 
+### Epic 2.7: Palette & Gradient Renderers ⭐ NEW
+**In Dependency Diagram:** "Epic 2.7: Renderers" (NEW - needs to be added)  
+**Status:** 📋 Not Started  
+**LOE:** 7 days  
+**Priority:** 🔴 Critical
+
+**Consolidates ALL palette and gradient rendering logic into shared, reusable components.**
+
+**Components Created:**
+1. `createStripsRenderer.js` - Palette strips (horizontal/vertical) - 3 days
+2. `createGradientsRenderer.js` - Gradient cards renderer - 2 days
+3. `createGradientEditor.js` - Gradient slider editor - 2 days
+
+**Figma Pages:**
+- [Explore Palettes](https://www.figma.com/design/mcJuQTxJdWsL0dMmqaecpn/Final-Color-Expansion-CCEX-221263)
+- [Explore Gradients](https://www.figma.com/design/mcJuQTxJdWsL0dMmqaecpn/Final-Color-Expansion-CCEX-221263?node-id=5736-190107&m=dev)
+- [Extract Gradient](https://www.figma.com/design/mcJuQTxJdWsL0dMmqaecpn/Final-Color-Expansion-CCEX-221263?node-id=6292-155757&m=dev)
+
+**Used By:** Epic 3.1 (Explore), Epic 3.2 (Extract), Epic 3.3 (Color Wheel), Epic 3.5 (Color Blindness), Epic 2.1 (Modal)
+
+**Dependencies:** Epic 2.0 (Floating Toolbar)
+
+**Blocks:** Epic 3.1, 3.2, 3.3, 3.5 - All page epics require these renderers for content display
+
+---
+
 ## 🟡 PHASE 3: Core Features
 
 ### Epic 3.1: Explore Palette/Gradients Page
@@ -154,7 +180,7 @@ This document maps each epic in the dependency diagram to its detailed flowchart
 **Status:** 🔄 In Progress  
 **Detailed Flowchart:** [Epic 3.1 - Explore Palette Gradients Page](https://www.figma.com/online-whiteboard/create-diagram/c6f84a26-f5e5-490e-91c1-514eaec401c4?utm_source=other&utm_content=edit_in_figjam&oai_id=&request_id=869d21af-bab2-4633-a550-7ebfb53de4c3)
 
-**Shows:** Palettes renderer, API integration, complete modal, search integration
+**Shows:** **Integration only** - Palettes renderer (Epic 2.7), gradients renderer (Epic 2.7), API integration, complete modal, search integration
 
 **Dependencies:**
 - Epic 2.0: Floating Toolbar (MWPW-187074)
@@ -163,6 +189,7 @@ This document maps each epic in the dependency diagram to its detailed flowchart
 - Epic 2.3: Search Component
 - Epic 2.5: CC Libraries Service
 - Epic 2.6: Share & Download Utilities
+- **Epic 2.7: Palette & Gradient Renderers (NEW - Critical)**
 
 ---
 
@@ -172,7 +199,7 @@ This document maps each epic in the dependency diagram to its detailed flowchart
 **Status:** 📋 To Do  
 **Detailed Flowchart:** [Epic 3.2 - Extract Palette Page](https://www.figma.com/online-whiteboard/create-diagram/620562f1-7624-4e28-80e0-9323e820b2e5?utm_source=other&utm_content=edit_in_figjam&oai_id=&request_id=5c2ccfa8-ff40-4991-a6bc-a7a7fda2be2d)
 
-**Shows:** Extract renderer, extraction API integration, extracted palette display, save functionality
+**Shows:** **Integration only** - Palette renderer (Epic 2.7), gradient slider editor (Epic 2.7), extraction API integration, save functionality
 
 **Dependencies:**
 - Epic 2.0: Floating Toolbar (MWPW-187074)
@@ -180,7 +207,7 @@ This document maps each epic in the dependency diagram to its detailed flowchart
 - Epic 2.4: Image Upload Component
 - Epic 2.5: CC Libraries Service
 - Epic 2.6: Share & Download Utilities
-- Gradient Component (MWPW-185804)
+- **Epic 2.7: Palette & Gradient Renderers (NEW - Critical)**
 
 ---
 
@@ -190,52 +217,51 @@ This document maps each epic in the dependency diagram to its detailed flowchart
 **Status:** 📋 To Do  
 **Detailed Flowchart:** [Epic 3.3 - Color Wheel Page](https://www.figma.com/online-whiteboard/create-diagram/fc3ada19-8f9c-4f66-a2dc-808860596cb2?utm_source=other&utm_content=edit_in_figjam&oai_id=&request_id=21ab5163-927b-41ae-a55a-09e9ec4ba00c)
 
-**Shows:** Color wheel component, color selection, palette generation, modal integration
+**Shows:** **Integration only** - Color wheel component, color selection, palette generation (Epic 2.7), modal integration
 
 **Dependencies:**
 - Epic 2.0: Floating Toolbar (MWPW-187074)
 - Epic 2.1: Modal/Drawer System (MWPW-185800)
 - Epic 2.5: CC Libraries Service
 - Epic 2.6: Share & Download Utilities
-- Palette Component (MWPW-185802)
+- **Epic 2.7: Palette & Gradient Renderers (NEW - Critical)**
 
 ---
 
-## 🟢 PHASE 4: Accessibility Tools
-
-### Epic 4.1: Contrast Checker
-**In Dependency Diagram:** "Epic 4.1: Contrast Checker"  
+### Epic 3.4: Contrast Checker
+**In Dependency Diagram:** "Epic 3.4: Contrast Checker" (was Epic 4.1)  
 **Jira Epic:** [MWPW-186710](https://jira.corp.adobe.com/browse/MWPW-186710) - JDI | Color Page Revamp | Contrast Checker (Integration)  
 **Status:** 📋 To Do  
-**Detailed Flowchart:** [Epic 4.1 - Contrast Checker](https://www.figma.com/online-whiteboard/create-diagram/af4301ff-04c7-4e85-9fd2-48a03425d457?utm_source=other&utm_content=edit_in_figjam&oai_id=&request_id=bfd0cdf3-c8b3-4bc4-a3ec-a8fe0857c8b5)
+**Detailed Flowchart:** [Epic 3.4 - Contrast Checker](https://www.figma.com/online-whiteboard/create-diagram/af4301ff-04c7-4e85-9fd2-48a03425d457?utm_source=other&utm_content=edit_in_figjam&oai_id=&request_id=bfd0cdf3-c8b3-4bc4-a3ec-a8fe0857c8b5)
 
-**Shows:** Contrast calculator, WCAG validation, color input methods
+**Shows:** Contrast calculator, WCAG validation, color input methods (standalone tool)
 
 **Dependencies:**
-- Epic 2.0: Floating Toolbar (MWPW-187074) - For actions
+- Epic 2.0: Floating Toolbar (MWPW-187074) - For actions (optional)
+- No Epic 2.7 dependency (standalone tool)
 
 ---
 
-### Epic 4.2: Color Blindness Simulator
-**In Dependency Diagram:** "Epic 4.2: Color Blindness Simulator"  
+### Epic 3.5: Color Blindness Simulator
+**In Dependency Diagram:** "Epic 3.5: Color Blindness Simulator" (was Epic 4.2)  
 **Jira Epic:** [MWPW-186751](https://jira.corp.adobe.com/browse/MWPW-186751) - JDI | Color Page Revamp | Color Blindness checker page (Integration)  
 **Status:** 📋 To Do  
-**Detailed Flowchart:** [Epic 4.2 - Color Blindness Simulator](https://www.figma.com/online-whiteboard/create-diagram/eb6d6eef-c871-4070-ac15-4b00e47db93d?utm_source=other&utm_content=edit_in_figjam&oai_id=&request_id=793ead1c-8756-4de0-9df5-4c737794b979)
+**Detailed Flowchart:** [Epic 3.5 - Color Blindness Simulator](https://www.figma.com/online-whiteboard/create-diagram/eb6d6eef-c871-4070-ac15-4b00e47db93d?utm_source=other&utm_content=edit_in_figjam&oai_id=&request_id=793ead1c-8756-4de0-9df5-4c737794b979)
 
-**Shows:** Simulator component, filter types, image upload & preview
+**Shows:** **Integration only** - Simulator component, filter types, palette strips renderer (Epic 2.7), image upload & preview
 
 **Dependencies:**
 - Epic 2.0: Floating Toolbar (MWPW-187074) - For actions
 - Epic 2.4: Image Upload Component - For uploading images
-- Palette Component (MWPW-185802) - For displaying palette strips
+- **Epic 2.7: Palette & Gradient Renderers (NEW - Critical)** - For displaying palette strips
 
 ---
 
-## 🔵 PHASE 5: Documentation
+## 🔵 PHASE 4: Documentation
 
-### Epic 5.1: Global Variables Cheatsheet
-**In Dependency Diagram:** "Epic 5.1: Global Variables"  
-**Detailed Flowchart:** [Epic 5.1 - Global Variables Cheatsheet](https://www.figma.com/online-whiteboard/create-diagram/d16dfcc2-9cca-409e-9903-298b0e19709d?utm_source=other&utm_content=edit_in_figjam&oai_id=&request_id=65d47616-7fb7-46a3-ba77-116ac9900850)
+### Epic 4.1: Global Variables Cheatsheet
+**In Dependency Diagram:** "Epic 4.1: Global Variables" (was Epic 5.1)  
+**Detailed Flowchart:** [Epic 4.1 - Global Variables Cheatsheet](https://www.figma.com/online-whiteboard/create-diagram/d16dfcc2-9cca-409e-9903-298b0e19709d?utm_source=other&utm_content=edit_in_figjam&oai_id=&request_id=65d47616-7fb7-46a3-ba77-116ac9900850)
 
 **Shows:** Variables display, interactive examples
 
@@ -263,6 +289,6 @@ For a complete list of all flowcharts, see: [EPIC_FLOWCHARTS_INDEX.md](./EPIC_FL
 
 ---
 
-**Last Updated:** 2025-01-27  
-**Total Epics:** 15  
+**Last Updated:** 2026-02-03  
+**Total Epics:** 17 (includes Epic 0.1 Planning & Epic 2.7 Renderers)  
 **All Flowcharts Linked:** ✅
