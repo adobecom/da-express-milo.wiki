@@ -127,6 +127,83 @@ This epic consolidates ALL palette and gradient rendering logic into shared, reu
 
 ---
 
+### Epic 2.8: Color Bento Component ⭐ NEW
+**Figma Page:** [Color Bento Component](https://www.figma.com/design/mcJuQTxJdWsL0dMmqaecpn/Final-Color-Expansion-CCEX-221263?node-id=6946-469481&m=dev)
+
+**Components:**
+- `createColorBento.js` - Main Color Bento component
+- `svg-color-engine.js` - SVG color manipulation engine
+- `svg-templates.js` - SVG template management
+- `color-bento.css` - Gallery styles
+
+**Jira Ticket:** [MWPW-186676](https://jira.corp.adobe.com/browse/MWPW-186676)  
+**Status:** 📋 Not Started  
+**LOE:** 6 days  
+**Priority:** 🔴 Critical
+
+**Used By:**
+- ✅ **Color Wheel page** (Epic 3.3, MWPW-186674) - Live preview of generated palettes
+- ✅ **Contrast Checker** (Epic 3.4, MWPW-186710) - Preview of contrast-adjusted colors
+- ✅ **Color Blindness Simulator** (Epic 3.5, MWPW-186751) - Preview of color-blind filtered images
+
+**Why Critical:**
+Dynamic SVG Preview Gallery that displays marketing materials (posters, social graphics, flyers) that update in real-time as colors change. This component was identified as a critical planning gap on 2026-02-03. Like Epic 2.7, it's used across 3+ pages and must be built as a shared component to prevent 12-15 days of duplicate work.
+
+**Features:**
+- SVG color manipulation engine (parse and modify SVG DOM in real-time)
+- Gallery layout (mobile: 1 column, tablet: 2 columns, desktop: 3-4 columns)
+- Real-time color updates from parent pages
+- SVG template management (posters, social media graphics, flyers)
+- Performance optimized for multiple SVGs updating simultaneously
+
+**Dependencies:**
+- None (foundational component)
+
+**Blocks:**
+- Epic 3.3: Color Wheel Page
+- Epic 3.4: Contrast Checker
+- Epic 3.5: Color Blindness Simulator
+
+---
+
+### Epic 2.9: Palette Builder Component ⭐ NEW
+**Figma Page:** [Palette Builder Component](https://www.figma.com/design/mcJuQTxJdWsL0dMmqaecpn/Final-Color-Expansion-CCEX-221263?node-id=6946-473902&m=dev)
+
+**Components:**
+- `createPaletteBuilder.js` - Main palette builder component
+- `createBaseColorTab.js` - Base color picker tab
+- `createImageTab.js` - Image upload tab
+- `createColorWheelTab.js` - Color wheel tab
+- `palette-builder.css` - Palette builder styles
+
+**Jira Ticket:** [MWPW-186675](https://jira.corp.adobe.com/browse/MWPW-186675)  
+**Status:** 📋 Not Started  
+**LOE:** 6 days  
+**Priority:** 🟡 High
+
+**Used By:**
+- ✅ **Color Wheel page** (Epic 3.3, MWPW-186674) - Entry point for palette generation
+
+**Why Important:**
+Complex inline component that allows users to create color palettes using three different starting methods: **Base Color** (2D gradient picker + hue slider), **Image** (upload & extract), or **Color Wheel** (interactive wheel). Built as a shared component following the project philosophy: "Everything is a component" - we don't predict future reuse, we architect for it.
+
+**Features:**
+- **Base Color Tab:** 2D gradient picker, hue slider, hex input, RGB/HSL/HEX conversion, color lock
+- **Image Tab:** Integration with Epic 2.4 (Image Upload), drag & drop, file validation, color extraction
+- **Color Wheel Tab:** Interactive wheel with draggable selector, real-time preview
+- Tab management with keyboard navigation (Arrow keys, Tab, Enter)
+- ARIA attributes for full accessibility
+- Mobile-first responsive design
+
+**Dependencies:**
+- Epic 2.4: Image Upload Component (for Image tab)
+- Color Wheel component (for Color Wheel tab, part of Epic 3.3)
+
+**Blocks:**
+- Epic 3.3: Color Wheel Page
+
+---
+
 ## 🟡 Core Feature Components (Phase 3)
 
 ### Explore Page - Gradients
