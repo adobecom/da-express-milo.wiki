@@ -25,8 +25,8 @@
 
 | Step | Document | What You'll Find |
 |------|----------|------------------|
-| **1. Start Here** | This page | All 18 epics, status, LOE, dependencies |
-| **2. Detailed Breakdown** | [Epic Breakdown Prioritized](Epic-Breakdown-Prioritized) | User stories, tasks, sprint planning |
+| **1. Start Here** | This page | All 17 epics, status, LOE, dependencies |
+| **2. Detailed Breakdown** | [Color: Epic Breakdown Prioritized](Color:-Epic-Breakdown-Prioritized) | User stories, tasks, sprint planning |
 | **3. Visual Flowcharts** | [Figma: Epic Dependencies Board](https://www.figma.com/board/09JHA8g1dyO0LR6Y6lBNlv/Epic-Dependencies-and-Development-Sequence?node-id=1-24) | Visual dependency diagram |
 
 ---
@@ -90,9 +90,9 @@
 - **MVP Scope Definition** - Prioritization, phase structure, critical path identification
 
 **Documentation:**
-- [Epic Breakdown Prioritized](Epic-Breakdown-Prioritized)
-- [Epic LOE Summary](Epic-LOE-Summary)
-- [Epic Flowcharts Index](Epic-Flowcharts-Index)
+- [Color: Epic Breakdown Prioritized](Color:-Epic-Breakdown-Prioritized)
+- [Color: Epic LOE Summary](Color:-Epic-LOE-Summary)
+- [Color: Epic Flowcharts Index](Color:-Epic-Flowcharts-Index)
 - [Figma Epic Dependencies Board](https://www.figma.com/board/09JHA8g1dyO0LR6Y6lBNlv/Epic-Dependencies-and-Development-Sequence?node-id=1-24)
 
 ---
@@ -238,11 +238,11 @@ All pages are equal importance - 5 standalone pages with integrated toolbars and
 - **[`color-service-layer`](https://github.com/adobecom/da-express-milo/tree/color-service-layer)** - Epic 0.2 Data Service (PLG Team)
 
 ### Detailed Documentation
-- **[Epic Flowcharts Index](Epic-Flowcharts-Index)** - All epic flowcharts
-- **[Epic Breakdown Prioritized](Epic-Breakdown-Prioritized)** - Detailed user stories & tasks
-- **[Epic LOE Summary](Epic-LOE-Summary)** - Detailed LOE calculations
+- **[Color: Epic Flowcharts Index](Color:-Epic-Flowcharts-Index)** - All epic flowcharts
+- **[Color: Epic Breakdown Prioritized](Color:-Epic-Breakdown-Prioritized)** - Detailed user stories & tasks
+- **[Color: Epic LOE Summary](Color:-Epic-LOE-Summary)** - Detailed LOE calculations
 - **[Color: Components By Figma Pages](Color:-Components-By-Figma-Pages)** - Component mapping
-- **[Epic Dependencies With Links](Epic-Dependencies-With-Links)** - Dependency mapping
+- **[Color: Epic Dependencies With Links](Color:-Epic-Dependencies-With-Links)** - Dependency mapping
 
 ---
 

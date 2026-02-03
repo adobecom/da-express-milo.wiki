@@ -8,12 +8,12 @@ Welcome to the Color Explorer Planning Wiki! This wiki contains comprehensive pl
 
 ### 📊 Planning Overview
 - **[Color: Master Plan](Color:-Master-Plan)** - Complete project overview with all 17 epics, timelines, and dependencies
-- **[Epic Breakdown Prioritized](Epic-Breakdown-Prioritized)** - Detailed user stories, tasks, and sprint planning
-- **[Epic LOE Summary](Epic-LOE-Summary)** - Level of effort estimates and timeline calculations
+- **[Color: Epic Breakdown Prioritized](Color:-Epic-Breakdown-Prioritized)** - Detailed user stories, tasks, and sprint planning
+- **[Color: Epic LOE Summary](Color:-Epic-LOE-Summary)** - Level of effort estimates and timeline calculations
 
 ### 📈 Visual Documentation
-- **[Epic Flowcharts Index](Epic-Flowcharts-Index)** - Flowchart links for all epics
-- **[Epic Dependencies With Links](Epic-Dependencies-With-Links)** - Dependency mapping with flowchart links
+- **[Color: Epic Flowcharts Index](Color:-Epic-Flowcharts-Index)** - Flowchart links for all epics
+- **[Color: Epic Dependencies With Links](Color:-Epic-Dependencies-With-Links)** - Dependency mapping with flowchart links
 - **[Color: Components By Figma Pages](Color:-Components-By-Figma-Pages)** - Figma design to component mapping
 
 ### 🎫 Jira Integration
