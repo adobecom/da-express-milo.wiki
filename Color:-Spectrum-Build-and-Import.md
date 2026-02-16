@@ -1,5 +1,3 @@
-# Color: Spectrum Build and Import
-
 How we build and consume [Adobe Spectrum Web Components](https://opensource.adobe.com/spectrum-web-components/) in da-express-milo.
 
 ---
