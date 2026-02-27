@@ -1,5 +1,3 @@
-# Shared Component to Block Import
-
 Use this pattern to add a **shared component** in color-shared and use it from a block (e.g. **color-wheel**). Example: **Action Menu** (tool switcher).
 
 ---
