@@ -33,6 +33,8 @@ Then open:
 
 `http://localhost:8080/dev/spectrum-icons-catalog.html`
 
+<img width="796" height="806" alt="Screenshot 2026-03-11 at 10 06 20 AM" src="https://github.com/user-attachments/assets/af47b938-c517-4170-9825-4ee5dfcb8288" />
+
 ## Quick verification
 
 - The page should render a Spectrum icon grid
