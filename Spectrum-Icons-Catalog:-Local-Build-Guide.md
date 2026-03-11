@@ -1,5 +1,3 @@
-# Spectrum Icons Catalog: Local Build Guide
-
 ## Prerequisites
 
 - Node.js and npm installed
