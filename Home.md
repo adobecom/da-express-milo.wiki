@@ -14,11 +14,10 @@ For Color Page Revamp planning documentation, see:
 ## Technical Documentation
 
 ### Other Guides
-- [Agentic QA Process](Agentic-QA-Process) - Environment comparison, interaction evidence, video, and sign-off
 - [Video Optimization Technical Guide](Video-Optimization-Technical-Guide)
 - [Frictionless Consolidation](Frictionless-Consolidation) - Tech debt tracking
 
 ---
 
 **Maintained by:** Frontend Team  
-**Last Updated:** 2026-11-04
+**Last Updated:** 2026-02-03
